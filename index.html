@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Divisible by 3</title>
+</head>
+<body>
+<h2>Numbers divisible by 3 (1–1000)</h2>
+<button onclick="showNumbers()">Show Numbers</button>
+
+<p id="output"></p>
+
+<script>
+    function showNumbers() {
+        let i = 1;
+        let result = "";
+
+        while (i <= 1000) {
+            if (i % 3 === 0) {
+                result += i + " ";
+            }
+            i++;
+        }
+
+        document.getElementById("output").innerText = result;
+    }
+</script>
+</body>
+</html>
